@@ -7,7 +7,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        mono: ['Fira Code', 'Consolas', 'Monaco', 'Courier New', 'monospace'],
+        sans: ['Pretendard', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['JetBrains Mono', 'Fira Code', 'Consolas', 'Monaco', 'monospace'],
       },
       animation: {
         'shake': 'shake 0.4s cubic-bezier(.36,.07,.19,.97) both',
