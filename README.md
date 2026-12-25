@@ -13,6 +13,8 @@
 
 ## 📌 Overview
 
+> **Note:** The application's user interface (buttons, memory labels, modals, and demo narrations) is built in **Korean (한국어)**.
+
 Many students hear about "Buffer Overflow" in theory, but rarely see what actually happens inside server memory.  
 This standalone web application visualizes a classic **10-byte fixed-size password buffer (`char password[10]`)** placed right next to an **administrator privilege flag (`int admin_flag`)** in memory.
 
@@ -161,6 +163,8 @@ npm run preview
 ---
 
 ## 📌 프로젝트 개요
+
+> **참고:** 이 시스템의 모든 사용자 인터페이스(버튼, 메모리 레이블, 결과 모달, 시연 설명 등)는 **한국어(Korean)**로 제작되었습니다.
 
 많은 학생들이 '버퍼 오버플로우'를 이론으로만 배우고, 실제로 서버 메모리 내부에서 어떤 일이 벌어지는지는 눈으로 보기 어렵습니다.  
 이 시뮬레이터는 메모리 상에 나란히 배치된 **10칸짜리 고정 크기 비밀번호 버퍼(`char password[10]`)**와 **관리자 권한 스위치(`int admin_flag`)**를 실시간으로 시각화합니다.
